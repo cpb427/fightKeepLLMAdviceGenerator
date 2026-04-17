@@ -1,0 +1,6 @@
+@FightKeepLLMGenerator_HostAddress = http://localhost:5236
+
+GET {{FightKeepLLMGenerator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
